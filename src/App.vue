@@ -1,11 +1,27 @@
-<script setup lang="ts"></script>
+<script setup lang="ts">
+import ContactForm from './components/ContactForm.vue'
+import FilterableList from './components/FilterableList.vue'
+
+const frenchCities = [
+  'Paris',
+  'Lyon',
+  'Marseille',
+  'Bordeaux',
+  'Lille',
+  'Nantes',
+  'Strasbourg',
+  'Toulouse',
+]
+</script>
 
 <template>
-  <h1>You did it!</h1>
-  <p>
-    Visit <a href="https://vuejs.org/" target="_blank" rel="noopener">vuejs.org</a> to read the
-    documentation
-  </p>
+  <main>
+    <h2>Filterable List</h2>
+    <FilterableList :items="frenchCities" />
+
+    <h2>Contact Form</h2>
+    <ContactForm />
+  </main>
 </template>
 
 <style scoped></style>
